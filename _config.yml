@@ -1,0 +1,13 @@
+# GitHub Pages: https://secondwindlimited.github.io/awesome-bird-identification/
+title: "Awesome Bird Identification"
+description: "A curated list of bird identification apps, bird sound ID tools, open-source projects and open bird datasets."
+url: https://secondwindlimited.github.io
+baseurl: /awesome-bird-identification
+lang: en
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author:
+  name: SECOND WIND LIMITED
+  url: https://secondwindltd.xyz/
